@@ -127,7 +127,7 @@ let songs = [
         songName: "Bulleya",
         artist: "Amit Mishra, Shilpa Rao",
         songPath: "songs/16 Bulleya.mp3",
-        coverPath: "songs poster/Bulleya.png",
+        coverPath: "songs poster/16 Bulleya.png",
         duration: "0:00"
     },
 
